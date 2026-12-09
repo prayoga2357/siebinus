@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#000000">
+  <meta name="description" content="Woday brings your calendar, tasks, reminders, and notes together in one beautifully simple workspace for Mac.">
+  <title>Woday — Your day, beautifully connected.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;650;700;750;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <svg class="header-curve header-curve--left" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+      <path d="M 0 0 H 100 C 44.77 0 0 44.77 0 100 Z"></path>
+    </svg>
+    <svg class="header-curve header-curve--right" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+      <path d="M 0 0 H 100 C 44.77 0 0 44.77 0 100 Z"></path>
+    </svg>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Woday home">
+        <img
+          class="brand-icon"
+          src="assets/woday-mascot.jpg"
+          alt=""
+          width="40"
+          height="40"
+        >
+        <span class="brand-name">Woday</span>
+      </a>
+
+      <div class="nav-links" id="primary-navigation">
+        <div class="drawer-nav-items">
+          <a class="nav-link is-current" href="#home" aria-current="page">Home</a>
+          <a class="nav-link" href="https://www.woday.app/#features" target="_blank" rel="noopener noreferrer">Features</a>
+          <a class="nav-link" href="https://www.woday.app/#faq" target="_blank" rel="noopener noreferrer">FAQ</a>
+          <a class="nav-link" href="https://www.woday.app/#pricing" target="_blank" rel="noopener noreferrer">Pricing</a>
+        </div>
+
+        <a class="drawer-cta" href="https://www.woday.app/#pricing" target="_blank" rel="noopener noreferrer">
+          <span>Download</span>
+        </a>
+      </div>
+
+      <a class="nav-cta" href="https://www.woday.app/#pricing" target="_blank" rel="noopener noreferrer">
+        <span class="cta-long">Get Woday for Mac</span>
+        <span class="cta-short">Get Woday</span>
+        <svg aria-hidden="true" viewBox="0 0 16 16" fill="none">
+          <path d="M3.25 8h9.5M8.5 3.75 12.75 8 8.5 12.25" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
+
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-label="Open navigation menu"
+        aria-controls="primary-navigation"
+        aria-expanded="false"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main id="home" class="hero-panel">
+    <section class="hero-content" aria-labelledby="hero-title">
+      <img
+        class="app-icon"
+        src="assets/woday-mascot.jpg"
+        alt="Woday red mascot app icon"
+        width="110"
+        height="110"
+      >
+
+      <p class="eyebrow">Tasks, Notes &amp; Calendar. One beautiful Mac app.</p>
+
+      <h1 id="hero-title">
+        <span class="headline-line">Your day,<br class="mobile-break"> beautifully</span>
+        <span class="headline-line">connected.</span>
+      </h1>
+
+      <p class="description">
+        Meet Woday, your all-in-one planner for Mac. Bring your calendar, tasks, reminders,<br class="desktop-break">
+        and notes together in one beautifully simple workspace. Plan your days, organize<br class="desktop-break">
+        your life, and keep everything connected.
+      </p>
+
+      <div class="social-proof" aria-label="Rated five stars and used by over 420 Mac users">
+        <span class="stars" aria-hidden="true">
+          <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+        </span>
+        <span class="proof-copy">Used by 420+ mac users</span>
+      </div>
+    </section>
+  </main>
+<script>window.addEventListener("load", () => document.querySelector(".menu-toggle").click());</script>
+</body>
+</html>
