@@ -1,9 +1,0 @@
-{
-  "redirects": [
-    {
-      "source": "/dws26/:path*",
-      "destination": "https://siebinus.my.id/dws26",
-      "permanent": true
-    }
-  ]
-}
