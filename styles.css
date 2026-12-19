@@ -1102,3 +1102,20 @@ section[aria-labelledby="overseas-university-heading"] {
   height: auto;
   min-height: 0;
 }
+
+/* Campus map: retain the rounded white-panel shape with no inner padding. */
+.campus-map-panel {
+  padding: 0;
+  overflow: hidden;
+  border-radius: var(--header-cutout-size);
+  background: #fff;
+}
+
+.campus-map-panel iframe {
+  display: block;
+  width: 100%;
+  height: clamp(320px, 45vw, 560px);
+  border: 0;
+  border-radius: inherit;
+}
+
